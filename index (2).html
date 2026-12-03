@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمّل الفيديوهات</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; padding:16px;
+         font-family:Tahoma, Arial, sans-serif; background:#0f172a; color:#f1f5f9; }
+  main { width:100%; max-width:480px; background:#1e293b; padding:24px; border-radius:16px; text-align:center; }
+  input, select, button { width:100%; padding:14px; margin-top:12px; border-radius:10px; border:0; font-size:16px; }
+  input { direction:ltr; }
+  button { background:#6366f1; color:#fff; cursor:pointer; font-weight:bold; }
+  button:disabled { opacity:.5; }
+  #status { min-height:24px; line-height:1.7; }
+  small { color:#94a3b8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>⬇️ محمّل الفيديوهات</h1>
+  <p>TikTok · YouTube · Instagram · Facebook · X</p>
+  <form action="/download" method="get">
+    <input name="url" type="url" placeholder="https://..." required>
+    <select name="type">
+      <option value="video">فيديو MP4</option>
+      <option value="audio">صوت فقط</option>
+    </select>
+    <button>تحميل</button>
+  </form>
+  <p>بعد الضغط انتظر حتى يبدأ التحميل</p>
+  <small>حمّل فقط الفيديوهات الخاصة بك أو المسموح لك بتحميلها.</small>
+</main>
+</body>
+</html>
